@@ -2,7 +2,7 @@ The Automatic Template Version Injection development feature of the template is 
 
 This works by implementing [Git Attributes](https://git-scm.com/docs/gitattributes) configuration file and special Clean/Smudge filters to automatically inserts git revision to template on revision checkout, and removes it while moving changes to the staging area so it won't pollute the actual source code(which is `@@TEMPLATE_VERSION@@` dummy string)
 
-The constant/parameter/variable `META_BASED_ON_GNU_BASH_SHELL_SCRIPT_TEMPLATE_VERSION` to hold such value so it can also be referenced in script(however currently no attempt for doing so as this further complicates the script).  This line(and a few lines that documents it) is inserted in the end of the script to avoid confusion.
+A new global parameter, `META_BASED_ON_GNU_BASH_SHELL_SCRIPT_TEMPLATE_VERSION`, is intruduced to hold such value so it can also be referenced in script(however currently no attempt for doing so as this further complicates the script).  This line(and a few lines that documents it) is inserted in the end of the script to avoid confusion.
 
 ```
 ## This script is based on the GNU Bash Shell Script Template project
